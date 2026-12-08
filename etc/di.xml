@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<!--
+  ~ @package   Webcode_ReviewAutoApproveAmasty
+  ~ @copyright Copyright © 2026 Webcode (https://webcode.bg/)
+  ~ @license   https://opensource.org/licenses/OSL-3.0 Open Software License (OSL 3.0)
+  -->
+<!-- Amasty's approval actions (the review coupon e-mail) on every approval, not only in the admin. -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\Review\Model\Review">
+        <plugin name="webcode_review_auto_approve_amasty_approval_actions"
+                type="Webcode\ReviewAutoApproveAmasty\Plugin\ApprovalActionsPlugin"/>
+    </type>
+</config>

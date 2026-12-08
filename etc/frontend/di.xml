@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<!--
+  ~ @package   Webcode_ReviewAutoApproveAmasty
+  ~ @copyright Copyright © 2026 Webcode (https://webcode.bg/)
+  ~ @license   https://opensource.org/licenses/OSL-3.0 Open Software License (OSL 3.0)
+  -->
+<!--
+    The Amasty Hyvä review form (fetch) gets {"approved": true} for an auto-approved review.
+    After Webcode_ReviewAutoApprove's message plugin (100) and Amasty_AdvancedReviewHyva's
+    remove-messages plugin, whose afterExecute takes only a Redirect.
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\Review\Controller\Product\Post">
+        <plugin name="webcode_review_auto_approve_amasty_ajax"
+                type="Webcode\ReviewAutoApproveAmasty\Plugin\ReviewPostAjaxPlugin"
+                sortOrder="110"/>
+    </type>
+</config>

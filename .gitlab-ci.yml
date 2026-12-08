@@ -1,0 +1,13 @@
+# Webcode_ReviewAutoApproveAmasty — CI на модула.
+#
+# Amasty е `suggest`, не hard require (платен, в CI го няма): модулът се
+# инсталира и тества без него, а класът на Amasty се взима чак при нужда, тъй че
+# setup:di:compile минава. SOURCE_DEPS и МАТРИЦА НЯМА нарочно — депите се извеждат
+# от composer.json, а легите идват от дефолта на pipeline-а.
+include:
+  - project: 'ci/magento-module-pipeline'
+    file: '/templates/module.yml'
+    ref: master
+
+variables:
+  COMPOSER_PACKAGE: "webcode/module-review-auto-approve-amasty"
