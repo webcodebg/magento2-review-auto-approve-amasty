@@ -1,6 +1,6 @@
 {
   "name": "webcode/module-review-auto-approve-amasty",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Amasty Advanced Review bridge for Webcode_ReviewAutoApprove: the review coupon also for auto-approved reviews, and the Hyvä review form told when a review was published.",
   "type": "magento2-module",
   "require": {
